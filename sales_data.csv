@@ -1,0 +1,11 @@
+OrderID,Customer,Product,Category,Quantity,Price,City,OrderDate
+1001,Arjun,Laptop,Electronics,1,55000,Hyderabad,2026-01-10
+1002,Priya,Mobile,Electronics,2,18000,Bangalore,2026-01-12
+1003,Rahul,Headphones,Electronics,3,2500,Chennai,2026-01-15
+1004,Sneha,Refrigerator,Appliances,1,32000,Delhi,2026-01-18
+1005,Vikram,TV,Electronics,1,45000,Mumbai,2026-01-20
+1006,Anjali,Washing Machine,Appliances,1,28000,Pune,2026-01-22
+1007,Kiran,Shoes,Fashion,2,3500,Hyderabad,2026-01-25
+1008,Meera,T-Shirt,Fashion,5,800,Bangalore,2026-01-27
+1009,Ravi,Watch,Accessories,1,6000,Chennai,2026-02-01
+1010,Divya,Bag,Accessories,2,2500,Delhi,2026-02-03
